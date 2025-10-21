@@ -774,27 +774,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 64ef218c5ae3a3e44a7c1bfa59742bb8, type: 3}
       propertyPath: m_LocalScale.x
-      value: 27.115398
+      value: 27.1154
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64ef218c5ae3a3e44a7c1bfa59742bb8, type: 3}
       propertyPath: m_LocalScale.y
-      value: 27.115398
+      value: 27.1154
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64ef218c5ae3a3e44a7c1bfa59742bb8, type: 3}
       propertyPath: m_LocalScale.z
-      value: 27.115398
+      value: 27.1154
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64ef218c5ae3a3e44a7c1bfa59742bb8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.882
+      value: 0.9537391
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64ef218c5ae3a3e44a7c1bfa59742bb8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.278
+      value: 0.8470825
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64ef218c5ae3a3e44a7c1bfa59742bb8, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.093886755
+      value: 0.047578897
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64ef218c5ae3a3e44a7c1bfa59742bb8, type: 3}
       propertyPath: m_LocalRotation.w
@@ -802,7 +802,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64ef218c5ae3a3e44a7c1bfa59742bb8, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 64ef218c5ae3a3e44a7c1bfa59742bb8, type: 3}
       propertyPath: m_LocalRotation.y
@@ -855,7 +855,7 @@ Animator:
   m_GameObject: {fileID: 1762177203}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 2a956c11f4558d344919c3bccdd3df4a, type: 2}
+  m_Controller: {fileID: 9100000, guid: 2d797a99691a00143aac5857f1107237, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -874,7 +874,7 @@ SceneRoots:
   - {fileID: 330585546}
   - {fileID: 410087041}
   - {fileID: 832575519}
-  - {fileID: 243483297}
   - {fileID: 1762177202}
+  - {fileID: 243483297}
   - {fileID: 281079851}
   - {fileID: 1037360134}
